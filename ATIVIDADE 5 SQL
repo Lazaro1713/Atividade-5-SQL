@@ -1,0 +1,88 @@
+EXERCICIO 1
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+LIMIT 5;
+
+
+EXERCICIO 2 
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+WHERE Quantity > 10
+ORDER BY OrderID
+LIMIT 3;
+
+
+EXERCICIO 3
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+WHERE Quantity 
+ORDER BY Quantity DESC
+LIMIT 7;
+
+
+EXERCICIO 4
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+WHERE ProductID = 4 
+LIMIT 10;
+
+
+EXERCICIO 5
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+WHERE OrderID 
+ORDER BY OrderDetailID DESC
+LIMIT 2;
+
+
+EXERCICIO 6
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails 
+ORDER BY Quantity DESC
+LIMIT 15;
+
+
+EXERCICIO 7
+SELECT
+OrderDetailID 'Ordem:',
+OrderID AS 'ID:',
+ProductID AS 'ID do produto:',
+Quantity AS 'Quantidade:'
+
+FROM OrderDetails
+ORDER BY Quantity, ProductID
+LIMIT 20;
+
+
+EXERCICIO 8
+
